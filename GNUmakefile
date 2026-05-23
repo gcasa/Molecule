@@ -1,0 +1,13 @@
+ifeq ($(GNUSTEP_MAKEFILES),)
+include Makefile
+else
+include $(GNUSTEP_MAKEFILES)/common.make
+
+APP_NAME = Molecule
+Molecule_OBJC_FILES = src/main.m
+Molecule_RESOURCE_FILES =
+Molecule_MAIN_MODEL_FILE =
+Molecule_GUI_LIBS += -lm
+
+include $(GNUSTEP_MAKEFILES)/application.make
+endif
