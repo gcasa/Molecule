@@ -7,7 +7,7 @@ RESOURCES_DIR = $(CONTENTS_DIR)/Resources
 SRC = src/main.m
 ICON_TOOL = $(BUILD_DIR)/make_icon
 ICONSET_DIR = $(BUILD_DIR)/$(APP_NAME).iconset
-APP_ICON = $(BUILD_DIR)/$(APP_NAME).icns
+APP_ICON = src/$(APP_NAME).icns
 
 .PHONY: all macos clean run
 

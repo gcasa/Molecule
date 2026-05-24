@@ -5,7 +5,7 @@ include $(GNUSTEP_MAKEFILES)/common.make
 
 APP_NAME = Molecule
 Molecule_OBJC_FILES = src/main.m
-Molecule_RESOURCE_FILES =
+Molecule_RESOURCE_FILES = src/Molecule.icns
 Molecule_MAIN_MODEL_FILE =
 Molecule_GUI_LIBS += -lm
 
